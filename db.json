@@ -1,0 +1,461 @@
+{
+  "bookings": [
+    {
+      "id": "e0f5ec14-4f6e-44cd-af5a-1f74328498ff",
+      "referenceId": "PTOW-2026-9952",
+      "customerName": "Sidharth Kumar",
+      "mobileNumber": "9876543210",
+      "whatsappNumber": "9876543210",
+      "serviceType": "outstation",
+      "vehicleCategory": "SUV",
+      "pickupLocation": "Patna Junction Railway Station",
+      "dropLocation": "Hajipur Main Road",
+      "viaLocations": [],
+      "journeyDate": "2026-12-01",
+      "pickupTime": "09:30",
+      "passengers": 4,
+      "tripType": "one-way",
+      "status": "new",
+      "createdAt": "2026-11-27T16:06:48.017Z",
+      "updatedAt": "2026-11-27T16:06:48.017Z"
+    },
+    {
+      "id": "2463f1bb-9465-45d8-9f16-c9f82128fe05",
+      "referenceId": "PTOW-2026-5824",
+      "customerName": "Test Customer",
+      "mobileNumber": "9876543210",
+      "whatsappNumber": "9876543210",
+      "serviceType": "outstation",
+      "vehicleCategory": "SUV",
+      "pickupLocation": "Patna Junction",
+      "dropLocation": "Hajipur Station",
+      "viaLocations": [],
+      "journeyDate": "2026-11-15",
+      "pickupTime": "10:00",
+      "passengers": 3,
+      "tripType": "one-way",
+      "status": "new",
+      "createdAt": "2026-11-09T17:47:36.942Z",
+      "updatedAt": "2026-11-09T17:47:36.942Z"
+    },
+    {
+      "id": "700f0295-3213-48a9-a08b-e5d23c77c879",
+      "referenceId": "PTOW-2026-6447",
+      "customerName": "Test Customer",
+      "mobileNumber": "9876543210",
+      "whatsappNumber": "9876543210",
+      "serviceType": "outstation",
+      "vehicleCategory": "SUV",
+      "pickupLocation": "Patna Junction",
+      "dropLocation": "Hajipur Station",
+      "viaLocations": [],
+      "journeyDate": "2026-11-15",
+      "pickupTime": "10:00",
+      "passengers": 3,
+      "tripType": "one-way",
+      "status": "new",
+      "createdAt": "2026-11-09T17:47:04.856Z",
+      "updatedAt": "2026-11-09T17:47:04.856Z"
+    },
+    {
+      "id": "eb7c8f12-1e5e-4633-9e27-5732e16adc2b",
+      "referenceId": "PTOW-2026-2046",
+      "customerName": "Test Customer",
+      "mobileNumber": "9876543210",
+      "whatsappNumber": "9876543210",
+      "serviceType": "outstation",
+      "vehicleCategory": "SUV",
+      "pickupLocation": "Patna Junction",
+      "dropLocation": "Hajipur Station",
+      "viaLocations": [],
+      "journeyDate": "2026-11-15",
+      "pickupTime": "10:00",
+      "passengers": 3,
+      "tripType": "one-way",
+      "status": "new",
+      "createdAt": "2026-11-09T17:46:15.337Z",
+      "updatedAt": "2026-11-09T17:46:15.337Z"
+    },
+    {
+      "id": "49ad4650-4cc7-491f-b7b7-84e4547fc51e",
+      "referenceId": "PTOW-2026-8961",
+      "customerName": "Test Customer",
+      "mobileNumber": "9876543210",
+      "whatsappNumber": "9876543210",
+      "serviceType": "outstation",
+      "vehicleCategory": "SUV",
+      "pickupLocation": "Patna Junction",
+      "dropLocation": "Hajipur Station",
+      "viaLocations": [],
+      "journeyDate": "2026-11-15",
+      "pickupTime": "10:00",
+      "passengers": 3,
+      "tripType": "one-way",
+      "status": "new",
+      "createdAt": "2026-11-09T17:44:55.849Z",
+      "updatedAt": "2026-11-09T17:44:55.849Z"
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "veh-suv-1",
+      "name": "Toyota Innova Crysta",
+      "category": "SUV",
+      "image": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=900&q=80",
+      "seats": 7,
+      "luggage": 4,
+      "transmission": "Manual",
+      "fuel": "Diesel",
+      "ac": true,
+      "features": [
+        "Plush Captain Seats",
+        "Rear AC Vents",
+        "Spacious Legroom",
+        "Charging Ports",
+        "High Ground Clearance"
+      ],
+      "isAvailable": true,
+      "orderIndex": 1,
+      "createdAt": "2026-11-09T17:30:54.677Z",
+      "updatedAt": "2026-11-09T17:30:54.678Z"
+    },
+    {
+      "id": "veh-suv-2",
+      "name": "Mahindra Scorpio-N",
+      "category": "SUV",
+      "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=900&q=80",
+      "seats": 7,
+      "luggage": 4,
+      "transmission": "Manual",
+      "fuel": "Diesel",
+      "ac": true,
+      "features": [
+        "Commanding Seating",
+        "Dual Zone Climate",
+        "Tough Terrain Ready",
+        "Rear Parking Assist",
+        "Power Windows"
+      ],
+      "isAvailable": true,
+      "orderIndex": 2,
+      "createdAt": "2026-11-09T17:30:54.678Z",
+      "updatedAt": "2026-11-09T17:30:54.678Z"
+    },
+    {
+      "id": "veh-suv-3",
+      "name": "Maruti Suzuki Ertiga",
+      "category": "SUV",
+      "image": "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=900&q=80",
+      "seats": 7,
+      "luggage": 3,
+      "transmission": "Manual",
+      "fuel": "CNG",
+      "ac": true,
+      "features": [
+        "Flexible 3-Row Seating",
+        "Rear AC with Controls",
+        "Economical Travel",
+        "Smooth Highway Ride",
+        "Music System"
+      ],
+      "isAvailable": true,
+      "orderIndex": 3,
+      "createdAt": "2026-11-09T17:30:54.678Z",
+      "updatedAt": "2026-11-09T17:30:54.678Z"
+    },
+    {
+      "id": "veh-sedan-1",
+      "name": "Maruti Suzuki Dzire",
+      "category": "SEDAN",
+      "image": "https://images.unsplash.com/photo-1550355291-bbee04a92027?auto=format&fit=crop&w=900&q=80",
+      "seats": 5,
+      "luggage": 3,
+      "transmission": "Manual",
+      "fuel": "Petrol",
+      "ac": true,
+      "features": [
+        "Comfortable Rear Bench",
+        "Large Boot Space",
+        "High Fuel Efficiency",
+        "Air Conditioned",
+        "Bluetooth Audio"
+      ],
+      "isAvailable": true,
+      "orderIndex": 4,
+      "createdAt": "2026-11-09T17:30:54.678Z",
+      "updatedAt": "2026-11-09T17:30:54.678Z"
+    },
+    {
+      "id": "veh-sedan-2",
+      "name": "Honda City",
+      "category": "SEDAN",
+      "image": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&w=900&q=80",
+      "seats": 5,
+      "luggage": 3,
+      "transmission": "Automatic",
+      "fuel": "Petrol",
+      "ac": true,
+      "features": [
+        "Executive Comfort",
+        "Silent Cabin",
+        "Sunroof Feature",
+        "Rear Armrest with Cupholders",
+        "Supreme Ride Quality"
+      ],
+      "isAvailable": true,
+      "orderIndex": 5,
+      "createdAt": "2026-11-09T17:30:54.678Z",
+      "updatedAt": "2026-11-09T17:30:54.678Z"
+    },
+    {
+      "id": "veh-sedan-3",
+      "name": "Hyundai Aura",
+      "category": "SEDAN",
+      "image": "https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=900&q=80",
+      "seats": 5,
+      "luggage": 2,
+      "transmission": "Manual",
+      "fuel": "CNG",
+      "ac": true,
+      "features": [
+        "Modern Styling",
+        "Crisp Air Conditioning",
+        "Fast USB Chargers",
+        "Smooth City Steering",
+        "Spacious Interior"
+      ],
+      "isAvailable": true,
+      "orderIndex": 6,
+      "createdAt": "2026-11-09T17:30:54.678Z",
+      "updatedAt": "2026-11-09T17:30:54.678Z"
+    },
+    {
+      "id": "veh-mini-1",
+      "name": "Maruti Suzuki WagonR",
+      "category": "MINI",
+      "image": "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=900&q=80",
+      "seats": 5,
+      "luggage": 2,
+      "transmission": "Manual",
+      "fuel": "CNG",
+      "ac": true,
+      "features": [
+        "Tall Boy Ease of Entry",
+        "Generous Headroom",
+        "Superb City Navigation",
+        "Quick Airport / Railway Drop",
+        "AC Cabin"
+      ],
+      "isAvailable": true,
+      "orderIndex": 7,
+      "createdAt": "2026-11-09T17:30:54.678Z",
+      "updatedAt": "2026-11-09T17:30:54.678Z"
+    },
+    {
+      "id": "veh-mini-2",
+      "name": "Maruti Suzuki Swift",
+      "category": "MINI",
+      "image": "https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&w=900&q=80",
+      "seats": 5,
+      "luggage": 2,
+      "transmission": "Manual",
+      "fuel": "Petrol",
+      "ac": true,
+      "features": [
+        "Sporty & Agile",
+        "Rapid Highway Maneuvering",
+        "Chilled Air Conditioning",
+        "Music System",
+        "Compact Luggage Boot"
+      ],
+      "isAvailable": true,
+      "orderIndex": 8,
+      "createdAt": "2026-11-09T17:30:54.678Z",
+      "updatedAt": "2026-11-09T17:30:54.678Z"
+    },
+    {
+      "id": "veh-mini-3",
+      "name": "Tata Tiago",
+      "category": "MINI",
+      "image": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=900&q=80",
+      "seats": 5,
+      "luggage": 2,
+      "transmission": "Manual",
+      "fuel": "Petrol",
+      "ac": true,
+      "features": [
+        "4-Star Safety Build",
+        "Harman Audio Setup",
+        "Solid Road Grip",
+        "Comfortable Suspension",
+        "Clean Sanitized Seats"
+      ],
+      "isAvailable": true,
+      "orderIndex": 9,
+      "createdAt": "2026-11-09T17:30:54.678Z",
+      "updatedAt": "2026-11-09T17:30:54.678Z"
+    }
+  ],
+  "ownerConfig": {
+    "owner1Name": "Rajeev Kumar",
+    "owner1Phone": "9153711640",
+    "owner1Whatsapp": "9153711640",
+    "owner2Name": "Deepak Kumar",
+    "owner2Phone": "9327367770",
+    "owner2Whatsapp": "9327367770",
+    "updatedAt": "2026-11-09T17:30:54.678Z"
+  },
+  "evolutionConfig": {
+    "apiUrl": "http://localhost:8080",
+    "apiKey": "",
+    "instanceName": "prime-taxi-instance",
+    "autoNotify": false,
+    "connected": false
+  },
+  "auditLogs": [
+    {
+      "id": "log-1795795608232-3mrg8",
+      "timestamp": "2026-11-27T16:06:48.232Z",
+      "ownerName": "Rajeev Kumar",
+      "ownerPhone": "9153711640",
+      "action": "LOGIN_FAILED",
+      "details": "Failed login attempt with incorrect password.",
+      "ip": "::ffff:127.0.0.1"
+    },
+    {
+      "id": "log-1795795608164-99t1u",
+      "timestamp": "2026-11-27T16:06:48.164Z",
+      "ownerName": "Deepak Kumar",
+      "ownerPhone": "9327367770",
+      "action": "LOGIN_SUCCESS",
+      "details": "Owner logged in successfully.",
+      "ip": "::ffff:127.0.0.1"
+    },
+    {
+      "id": "log-1795795608097-5l12z",
+      "timestamp": "2026-11-27T16:06:48.097Z",
+      "ownerName": "Rajeev Kumar",
+      "ownerPhone": "9153711640",
+      "action": "LOGIN_SUCCESS",
+      "details": "Owner logged in successfully.",
+      "ip": "::ffff:127.0.0.1"
+    },
+    {
+      "id": "log-1794246457121-yrj4b",
+      "timestamp": "2026-11-09T17:47:37.121Z",
+      "ownerName": "Rajeev Kumar",
+      "ownerPhone": "9153711640",
+      "action": "LOGIN_FAILED",
+      "details": "Failed login attempt with incorrect password.",
+      "ip": "::ffff:127.0.0.1"
+    },
+    {
+      "id": "log-1794246457065-bbcxu",
+      "timestamp": "2026-11-09T17:47:37.065Z",
+      "ownerName": "Deepak Kumar",
+      "ownerPhone": "9327367770",
+      "action": "LOGIN_SUCCESS",
+      "details": "Deepak Kumar logged into Admin Dashboard.",
+      "ip": "::ffff:127.0.0.1"
+    },
+    {
+      "id": "log-1794246457007-5t0oh",
+      "timestamp": "2026-11-09T17:47:37.007Z",
+      "ownerName": "Rajeev Kumar",
+      "ownerPhone": "9153711640",
+      "action": "LOGIN_SUCCESS",
+      "details": "Rajeev Kumar logged into Admin Dashboard.",
+      "ip": "::ffff:127.0.0.1"
+    },
+    {
+      "id": "log-1794246425031-4z8u2",
+      "timestamp": "2026-11-09T17:47:05.031Z",
+      "ownerName": "Rajeev Kumar",
+      "ownerPhone": "9153711640",
+      "action": "LOGIN_FAILED",
+      "details": "Failed login attempt with incorrect password.",
+      "ip": "::ffff:127.0.0.1"
+    },
+    {
+      "id": "log-1794246424975-er7d2",
+      "timestamp": "2026-11-09T17:47:04.975Z",
+      "ownerName": "Deepak Kumar",
+      "ownerPhone": "9327367770",
+      "action": "LOGIN_FAILED",
+      "details": "Failed login attempt with incorrect password.",
+      "ip": "::ffff:127.0.0.1"
+    },
+    {
+      "id": "log-1794246424918-3bimt",
+      "timestamp": "2026-11-09T17:47:04.918Z",
+      "ownerName": "Rajeev Kumar",
+      "ownerPhone": "9153711640",
+      "action": "LOGIN_FAILED",
+      "details": "Failed login attempt with incorrect password.",
+      "ip": "::ffff:127.0.0.1"
+    },
+    {
+      "id": "log-1794246375510-faa1m",
+      "timestamp": "2026-11-09T17:46:15.510Z",
+      "ownerName": "Rajeev Kumar",
+      "ownerPhone": "9153711640",
+      "action": "LOGIN_FAILED",
+      "details": "Failed login attempt with incorrect password.",
+      "ip": "::ffff:127.0.0.1"
+    },
+    {
+      "id": "log-1794246375454-qdtff",
+      "timestamp": "2026-11-09T17:46:15.455Z",
+      "ownerName": "Deepak Kumar",
+      "ownerPhone": "9327367770",
+      "action": "LOGIN_FAILED",
+      "details": "Failed login attempt with incorrect password.",
+      "ip": "::ffff:127.0.0.1"
+    },
+    {
+      "id": "log-1794246375399-mesjt",
+      "timestamp": "2026-11-09T17:46:15.399Z",
+      "ownerName": "Rajeev Kumar",
+      "ownerPhone": "9153711640",
+      "action": "LOGIN_FAILED",
+      "details": "Failed login attempt with incorrect password.",
+      "ip": "::ffff:127.0.0.1"
+    },
+    {
+      "id": "log-1794246296044-83hvq",
+      "timestamp": "2026-11-09T17:44:56.044Z",
+      "ownerName": "Rajeev Kumar",
+      "ownerPhone": "9153711640",
+      "action": "LOGIN_FAILED",
+      "details": "Failed login attempt with incorrect password.",
+      "ip": "::ffff:127.0.0.1"
+    },
+    {
+      "id": "log-1794246295970-hekqo",
+      "timestamp": "2026-11-09T17:44:55.970Z",
+      "ownerName": "Deepak Kumar",
+      "ownerPhone": "9327367770",
+      "action": "LOGIN_FAILED",
+      "details": "Failed login attempt with incorrect password.",
+      "ip": "::ffff:127.0.0.1"
+    },
+    {
+      "id": "log-1794246295915-f7yhd",
+      "timestamp": "2026-11-09T17:44:55.915Z",
+      "ownerName": "Rajeev Kumar",
+      "ownerPhone": "9153711640",
+      "action": "LOGIN_FAILED",
+      "details": "Failed login attempt with incorrect password.",
+      "ip": "::ffff:127.0.0.1"
+    },
+    {
+      "id": "log-init",
+      "ownerName": "System",
+      "ownerPhone": "0000000000",
+      "action": "SYSTEM_INITIALIZED",
+      "details": "Prime Taxi One Way database initialized with default fleet and owner configuration.",
+      "timestamp": "2026-11-09T17:30:54.678Z",
+      "ip": "127.0.0.1"
+    }
+  ]
+}
