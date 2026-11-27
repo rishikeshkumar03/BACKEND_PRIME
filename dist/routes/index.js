@@ -1,0 +1,13 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.apiRouter = void 0;
+const express_1 = require("express");
+const authRoutes_1 = require("./authRoutes");
+const bookingRoutes_1 = require("./bookingRoutes");
+const vehicleRoutes_1 = require("./vehicleRoutes");
+const configRoutes_1 = require("./configRoutes");
+exports.apiRouter = (0, express_1.Router)();
+exports.apiRouter.use('/admin', authRoutes_1.authRouter);
+exports.apiRouter.use('/bookings', bookingRoutes_1.bookingRouter);
+exports.apiRouter.use('/vehicles', vehicleRoutes_1.vehicleRouter);
+exports.apiRouter.use('/config', configRoutes_1.configRouter);

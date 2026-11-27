@@ -1,0 +1,13 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.configRouter = void 0;
+const express_1 = require("express");
+const configController_1 = require("../controllers/configController");
+const auth_1 = require("../middleware/auth");
+exports.configRouter = (0, express_1.Router)();
+exports.configRouter.get('/owners', configController_1.ConfigController.getOwnersConfig);
+exports.configRouter.put('/owners', auth_1.requireAdminAuth, configController_1.ConfigController.updateOwnersConfig);
+exports.configRouter.get('/evolution', auth_1.requireAdminAuth, configController_1.ConfigController.getEvolutionConfig);
+exports.configRouter.put('/evolution', auth_1.requireAdminAuth, configController_1.ConfigController.updateEvolutionConfig);
+exports.configRouter.post('/evolution-test', auth_1.requireAdminAuth, configController_1.ConfigController.testEvolutionNotification);
+exports.configRouter.get('/audit-logs', auth_1.requireAdminAuth, configController_1.ConfigController.getAuditLogs);

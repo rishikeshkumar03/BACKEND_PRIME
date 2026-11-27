@@ -1,0 +1,11 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.vehicleRouter = void 0;
+const express_1 = require("express");
+const vehicleController_1 = require("../controllers/vehicleController");
+const auth_1 = require("../middleware/auth");
+exports.vehicleRouter = (0, express_1.Router)();
+exports.vehicleRouter.get('/', vehicleController_1.VehicleController.getVehicles);
+exports.vehicleRouter.post('/', auth_1.requireAdminAuth, vehicleController_1.VehicleController.addVehicle);
+exports.vehicleRouter.patch('/:id/availability', auth_1.requireAdminAuth, vehicleController_1.VehicleController.toggleAvailability);
+exports.vehicleRouter.delete('/:id', auth_1.requireAdminAuth, vehicleController_1.VehicleController.deleteVehicle);
